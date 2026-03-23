@@ -1,0 +1,7 @@
+interface:
+  display_name: "Feature Migration"
+  short_description: "Migrate and adapt features from external repos"
+  default_prompt: "Use $feature-migration to migrate a feature from an external repository into this project with a feasibility report, adapted implementation plan, and integration notes."
+
+policy:
+  allow_implicit_invocation: true
